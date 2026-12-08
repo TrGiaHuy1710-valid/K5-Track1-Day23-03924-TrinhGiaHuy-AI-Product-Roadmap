@@ -13,10 +13,14 @@ File: bảng 2 trong [`ngay-23/1-danh-sach-viec.md`](../ngay-23/1-danh-sach-viec
 python3 scripts/tinh_diem.py --ghi
 ```
 
+Windows: chạy `$env:PYTHONUTF8 = "1"` một lần, rồi `py scripts/tinh_diem.py --ghi`.
+
 5. Nhóm có đồng ý với thứ hạng không? Ghi **Chọn** (`Tự làm`, `Mua`, `Chờ`, `Không làm`) và **Lý do**. Đổi hoặc bỏ việc thì lý do phải nói vì sao. Chọn `Chờ` thì ghi ngày xem lại, để "chờ" không thành "quên".
 6. Viết 1–2 câu vì sao việc hạng 1 đứng đầu, ở dòng cuối file.
 
 Nên để 2–3 người chấm riêng rồi so; chỗ chênh nhiều là chỗ cần bàn.
+
+**Nếu đã có** (slide trang 81): số trong file CS9 dùng để chấm Tác động; báo cáo đánh giá dùng để chấm Sẵn sàng đánh giá. **Chưa có** thì tự tin 0,5 và ghi việc đo vào tầng Bây giờ.
 
 ## Công thức
 
@@ -34,8 +38,10 @@ Làm trên web, không chạy được script: tự tính theo công thức, là
 |---|---|
 | Độ phủ (1–5) | Bao nhiêu người hoặc sự kiện bị ảnh hưởng trong một quý; 5 là gần như mọi khách |
 | Tác động (1–5) | Mức thay đổi trên chỉ số kết quả với mỗi người được phủ |
-| Tự tin | 1 = đã có số liệu đo; 0,8 = có lý do rất chắc; 0,5 = ước lượng. Chưa thử thì tối đa 0,8 |
+| Tự tin | Chỉ dùng 1, 0,8 hoặc 0,5. 1 = đã có số liệu đo hoặc lý do rất chắc; 0,8 = vừa; 0,5 = ước lượng. Chưa có số đo và không có lý do rất chắc thì tối đa 0,8 (slide trang 41) |
 | Công sức (1–5) | 1 là vài ngày một người; 5 là nhiều người-tháng |
+
+Mốc thang 1–5 ở trên là gợi ý của repo, vì slide không kèm mốc. Nhóm thống nhất mốc trước khi chấm.
 
 | Hệ số AI | Thấp (0–0,3) | Vừa (0,4–0,7) | Cao (0,8–1) |
 |---|---|---|---|

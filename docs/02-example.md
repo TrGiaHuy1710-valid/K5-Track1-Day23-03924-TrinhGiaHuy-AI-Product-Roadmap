@@ -9,6 +9,8 @@ Ví dụ từ slide ngày 23, nối tiếp bài kinh tế sản phẩm (CS9). M�
 
 ## Nhiệm vụ 1 · Một việc viết thành giả thuyết (slide trang 25)
 
+Slide trang 25 gọi đây là "việc số 1" trong file mẫu; trên bảng điểm ở slide trang 38, việc này xếp hạng 2.
+
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
 | 2 | Tự trả lời câu hỏi giá và tồn kho cho cửa hàng nhỏ | Giảm 50% tin nhắn chủ cửa hàng phải tự trả lời | Ta tin rằng câu hỏi giá, tồn kho chiếm hơn nửa tin nhắn; AI trả lời đúng sẽ giải phóng thời gian của chủ cửa hàng | AI tự xử lý ≥ 50% tin nhắn, sai < 3%, ở mốc ngày 90 của thử nghiệm |
@@ -34,13 +36,13 @@ Bảng điểm đầy đủ của bản mẫu (slide trang 38). Slide không cô
 | Tự trả lời câu hỏi giá, tồn kho | 7,65 | 2 | Tự làm | Dữ liệu giá, tồn kho riêng của từng cửa hàng: khó bị nuốt |
 | Kiểm chứng phí vượt hạn mức với khách dùng nhiều | 6,59 | 3 | Tự làm | Kiểm chứng biến nguy hiểm nhất của CS9; gần như không phải xây |
 | Tóm tắt hội thoại cuối ngày | 3,26 | 4 | Mua | Rủi ro bị nuốt 0,8: dùng tính năng có sẵn của mô hình nền |
-| Gửi tin chăm sóc lại khách cũ | 1,70 | 5 | Tự làm, để sau | Cần dữ liệu mua hàng và tuân thủ quy định gửi tin |
+| Gửi tin chăm sóc lại khách cũ | 1,70 | 5 | Tự làm | Để sau: cần dữ liệu mua hàng và tuân thủ quy định gửi tin |
 | Chốt đơn tự động trong hội thoại | 1,58 | 6 | Chờ | Cần Mức 2 ổn định và tích hợp kho, đơn hàng |
 | Trợ lý trả lời mọi câu hỏi chung | 0,36 | 7 | Không làm | Chỉ số không có ngưỡng; rủi ro bị nuốt 0,9 |
 
 Để ý: việc hạng 4 được chọn **Mua** chứ không tự làm. Thứ hạng không tự quyết định lựa chọn; cột lý do mới là thứ lãnh đạo sẽ hỏi.
 
-## Nhiệm vụ 3 · Bốn mức và chi phí theo mức (slide trang 47, 51, 57)
+## Nhiệm vụ 3 · Bốn mức và chi phí theo mức (slide trang 47, 51, 57, 65)
 
 | Mức | AI làm gì | Người làm gì | Cổng để lên mức này | % duyệt |
 |---|---|---|---|---|
@@ -49,9 +51,9 @@ Bảng điểm đầy đủ của bản mẫu (slide trang 38). Slide không cô
 | Mức 2 · Tự động một phần | Tự xử lý 3 nhóm câu hỏi, tự chuyển người khi không chắc | Xử lý ca chuyển lên; kiểm tra ngẫu nhiên 5% | Đúng ≥ 97% trên ≥ 500 ca của bộ đề | 10% |
 | Mức 3 · Tự động có giám sát | Tự chốt đơn đơn giản | Theo dõi bảng số liệu, xử lý ngoại lệ | So sánh với nhóm không dùng | 5% |
 
-Cột % duyệt lấy từ bảng chi phí ở slide trang 57. Slide trang 51–52 nói cổng phải có người xác nhận; bản mẫu chưa ghi tên người xác nhận, bài của bạn phải ghi.
+Cột % duyệt lấy từ bảng chi phí ở slide trang 57. Mức 1 ghi duyệt mẫu 20% (slide trang 47) nhưng % duyệt là 25% (slide trang 57): phần chênh có thể là các ca AI không chắc, slide không tách hai phần này. Cổng Mức 2 và Mức 3 lấy từ slide trang 65; ô "Không cần" của Mức 0 là repo ghi. Slide trang 51 nói cổng phải có người xác nhận; bản mẫu chưa ghi người xác nhận, bài của bạn phải ghi.
 
-Chi phí mỗi việc (slide trang 57): mô hình 73 đ + hạ tầng 190 đ + % duyệt × 1.500 đ (mỗi lần duyệt 1,5 phút × 60.000 đ/giờ).
+Chi phí mỗi việc (slide trang 57): 73 đ + 190 đ + % duyệt × 1.500 đ (mỗi lần duyệt 1,5 phút × 60.000 đ/giờ). Slide chỉ ghi "73 + 190", số liệu từ CS9; repo hiểu 73 đ là mô hình, 190 đ là hạ tầng.
 
 | Mức | Chi phí mỗi việc | Biên lợi nhuận |
 |---|---|---|
@@ -60,7 +62,7 @@ Chi phí mỗi việc (slide trang 57): mô hình 73 đ + hạ tầng 190 đ + %
 | Mức 2 · duyệt 10% | ≈ 413 đ | 74% |
 | Mức 3 · duyệt 5% | ≈ 338 đ | 78% |
 
-Kết luận của bản mẫu: biên ≥ 60% chỉ có từ Mức 2, nên Mức 0–1 phải ngắn và nhỏ. Slide không ghi doanh thu mỗi việc. Tính ngược từ bốn con số biên thì ra khoảng 1.540–1.590 đ, vì slide làm tròn biên. Muốn chạy thử script với bản mẫu thì dùng 1.574 đ: Mức 0–2 ra đúng như bảng trên, Mức 3 ra 79% thay vì 78%.
+Kết luận của bản mẫu: biên ≥ 60% chỉ có từ Mức 2, nên Mức 0–1 phải ngắn và nhỏ. Slide không ghi doanh thu mỗi việc. Suy ngược từ bốn biên đã làm tròn thì doanh thu nằm trong khoảng 1.568–1.572 đ; chạy thử script với 1.570 đ sẽ ra đúng cả bốn biên ở bảng trên. Đây là số suy ra, không phải số của slide.
 
 ## Nhiệm vụ 4 · Bảng ba tầng (slide trang 64–66)
 

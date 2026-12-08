@@ -17,4 +17,5 @@
 | 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
 | 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
 
+- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
 - Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->

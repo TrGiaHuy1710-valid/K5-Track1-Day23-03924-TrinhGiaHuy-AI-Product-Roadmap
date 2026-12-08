@@ -14,7 +14,7 @@
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf -->
+- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 

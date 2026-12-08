@@ -7,8 +7,11 @@ File: [`ngay-23/3-lo-trinh-ba-tang.md`](../ngay-23/3-lo-trinh-ba-tang.md) và [`
 1. Điền bảng: mỗi tầng 1–2 việc lấy từ danh sách việc và các mức tự động.
 2. Dòng "Căn cứ kinh tế": lấy số từ CS9 và biên theo mức ở bảng C của Nhiệm vụ 3.
 3. Điều kiện dừng tầng Bây giờ: **thời điểm + chỉ số + ngưỡng**, đo được với quy mô thử nghiệm.
-4. Hoàn thiện lịch rà soát 30/60/90 và các dòng theo sự kiện.
-5. Khám nghiệm trước: 3 lý do dự án có thể thất bại, mỗi lý do đưa vào lộ trình.
+4. Lịch rà soát: trên lớp điền 3 dòng ngày 30/60/90. Bốn dòng theo sự kiện hoàn thiện ở nhà.
+5. Ở nhà: khám nghiệm trước, 3 lý do dự án có thể thất bại, mỗi lý do đưa vào lộ trình.
+6. Ghi **ngày giao** của tầng Bây giờ và **ngày ra quyết định** của tầng Tiếp theo ở hai dòng dưới bảng.
+
+**Hết giờ thì ưu tiên:** (1) 8 dòng tầng Bây giờ, nhất là dòng 8 điều kiện dừng; (2) ngày giao và ngày ra quyết định; (3) rà soát ngày 30/60/90. Phần còn lại làm ở nhà, trước hạn nộp.
 
 ## Ba tầng, ba mức cam kết
 
@@ -58,7 +61,7 @@ Mỗi mô hình có "hạn dùng" khoảng 1–1,5 năm (slide trang 17). Đổi
 
 ## Khám nghiệm trước
 
-Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự viết lý do trong 2 phút, rồi nhóm chọn 3. Mỗi lý do đưa vào đúng một chỗ:
+Phần repo thêm, lấy từ lý thuyết slide trang 67; làm ở nhà. Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự viết vài lý do, rồi chọn 3 (repo đặt số 3 cho vừa bài). Mỗi lý do đưa vào đúng một chỗ:
 
 - lý do lớn nhất → **điều kiện dừng**;
 - lý do có thể phòng → **việc ở tầng Bây giờ**;
@@ -81,5 +84,7 @@ Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự vi�
 - [ ] Đủ 8/8 ô của tầng Bây giờ
 - [ ] Điều kiện dừng tầng Bây giờ có chỉ số, ngưỡng, thời điểm
 - [ ] Tầng Tiếp theo có ngày ra quyết định; tầng Sau này không có ngày
-- [ ] Lịch rà soát đủ 7 dòng, mỗi dòng có người quyết
-- [ ] Commit trước khi hết giờ
+- [ ] Có dòng ngày giao (tầng Bây giờ) và ngày ra quyết định (tầng Tiếp theo)
+- [ ] Trên lớp: rà soát 30/60/90 có chỉ số, quyết định, người quyết
+- [ ] Commit repo làm chung trước khi hết giờ
+- [ ] Ở nhà: đủ 7 dòng rà soát và 3 lý do khám nghiệm trước

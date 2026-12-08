@@ -64,11 +64,11 @@ flowchart LR
 | 0:05–0:17 | [Nhiệm vụ 1 · Danh sách việc theo giả thuyết](docs/04-nhiem-vu-1-gia-thuyet.md) | Bảng 1 trong [`ngay-23/1-danh-sach-viec.md`](ngay-23/1-danh-sach-viec.md) |
 | 0:17–0:32 | [Nhiệm vụ 2 · Chấm điểm ưu tiên](docs/05-nhiem-vu-2-uu-tien.md) | Bảng 2 trong [`ngay-23/1-danh-sach-viec.md`](ngay-23/1-danh-sach-viec.md) |
 | 0:32–0:45 | [Nhiệm vụ 3 · Các mức tự động và cổng đánh giá](docs/06-nhiem-vu-3-muc-tu-dong.md) | [`ngay-23/2-muc-tu-dong.md`](ngay-23/2-muc-tu-dong.md) |
-| 0:45–0:57 | [Nhiệm vụ 4 · Bảng ba tầng, điều kiện dừng, lịch rà soát](docs/07-nhiem-vu-4-lo-trinh.md) | [`ngay-23/3-lo-trinh-ba-tang.md`](ngay-23/3-lo-trinh-ba-tang.md), [`ngay-23/4-ra-soat.md`](ngay-23/4-ra-soat.md) |
-| 0:57–1:00 | Commit bài của nhóm | |
-| Ở nhà | [Nhiệm vụ 5 · Slide cho lãnh đạo, AI log, nộp](docs/08-nhiem-vu-5-va-nop-bai.md) | [`ngay-23/5-slide-lanh-dao.md`](ngay-23/5-slide-lanh-dao.md), [`AI_SUPPORT_LOG.md`](ngay-23/AI_SUPPORT_LOG.md) |
+| 0:45–0:57 | [Nhiệm vụ 4 · Bảng ba tầng, điều kiện dừng, rà soát 30/60/90](docs/07-nhiem-vu-4-lo-trinh.md) | [`ngay-23/3-lo-trinh-ba-tang.md`](ngay-23/3-lo-trinh-ba-tang.md), [`ngay-23/4-ra-soat.md`](ngay-23/4-ra-soat.md) |
+| 0:57–1:00 | Chủ repo làm chung commit bài của nhóm | Link repo làm chung ghi vào README mục 1 của mọi thành viên |
+| Ở nhà | Chép bài nhóm sang repo mình ([cách chép](SUBMISSION.md)); hoàn thiện rà soát theo sự kiện, khám nghiệm trước; [Nhiệm vụ 5 · Slide cho lãnh đạo, AI log, nộp](docs/08-nhiem-vu-5-va-nop-bai.md) | [`ngay-23/5-slide-lanh-dao.md`](ngay-23/5-slide-lanh-dao.md), [`AI_SUPPORT_LOG.md`](ngay-23/AI_SUPPORT_LOG.md) |
 
-Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang 78) là 3:00–4:00.
+Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang 78) là 3:00–4:00. Số thứ tự file trong `ngay-23/` khác số nhiệm vụ: nhìn cột cuối của bảng này.
 
 ## Vai trò trong nhóm
 
@@ -85,7 +85,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 1. **Đầu vào trước, điểm sau.** Thiếu đầu vào nào (bộ đề, dữ liệu, phân loại rủi ro) thì việc tạo ra đầu vào đó vào tầng Bây giờ.
 2. **Giả thuyết trước, chấm điểm sau.** Việc chưa có chỉ số và ngưỡng thì chưa chấm.
-3. **Không gõ tay cột Điểm, Hạng, Chi phí, Biên.** Chạy `python3 scripts/tinh_diem.py --ghi` để script điền.
+3. **Không gõ tay cột Điểm, Hạng, Chi phí, Biên.** Chạy `python3 scripts/tinh_diem.py --ghi` (Windows: `py scripts/tinh_diem.py --ghi`) để script điền.
 4. **Chưa qua cổng thì chưa lên mức**, kể cả khi đã tới ngày dự kiến.
 5. **Chỉ tầng Bây giờ có ngày giao.** Tầng Tiếp theo có ngày ra quyết định; tầng Sau này chỉ có điều kiện, không có ngày.
 6. **Không bịa số.** Số lấy từ buổi trước thì ghi nguồn; không có thì ghi là ước lượng và để mức tự tin thấp.
@@ -106,7 +106,8 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
 - Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: Họ tên; Họ tên; … -->
+- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
+- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
 - Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
 
 | Nhiệm vụ | File |

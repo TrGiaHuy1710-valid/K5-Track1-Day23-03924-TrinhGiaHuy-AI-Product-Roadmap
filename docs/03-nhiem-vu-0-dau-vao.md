@@ -15,8 +15,8 @@ File: [`ngay-23/0-dau-vao.md`](../ngay-23/0-dau-vao.md) và README mục 1. Slid
 | 2. Tài liệu yêu cầu, phỏng vấn khách | Nguồn cho danh sách việc và giả thuyết | Liệt kê việc từ mô tả sản phẩm hiện tại |
 | 3. Bộ bằng chứng | Kết quả đánh giá → cổng; danh sách rủi ro → điều kiện tuân thủ | Ghi "làm bộ bằng chứng" thành việc ở tầng Bây giờ |
 | 4. Bộ đề chuẩn, báo cáo đánh giá | Cổng đánh giá; lỗi hay gặp → việc cần làm | Ghi "xây bộ đề chuẩn 200 ca" thành việc ở tầng Bây giờ |
-| 5. Kế hoạch tuân thủ | Điều kiện tuân thủ cho từng mức tự động | Ghi "phân loại rủi ro" thành việc trước khi lên Mức 2 |
-| 6. Bảng theo dõi chỉ số, luật 30/60/90 | Chỉ số thành công, lịch rà soát ở `4-ra-soat.md` | Dùng mẫu lịch rà soát trên slide trang 68 |
+| 5. Kế hoạch tuân thủ | Điều kiện tuân thủ cho từng mức tự động | Ghi "phân loại rủi ro" thành việc ở tầng Bây giờ (phải xong trước khi lên Mức 2) |
+| 6. Bảng theo dõi chỉ số, luật 30/60/90 | Chỉ số thành công, lịch rà soát ở `4-ra-soat.md` | Dùng lịch rà soát mẫu ở Nhiệm vụ 4; không cần thêm việc |
 
 ## Chỉ số Sao Bắc Đẩu viết thế nào
 
@@ -26,7 +26,9 @@ File: [`ngay-23/0-dau-vao.md`](../ngay-23/0-dau-vao.md) và README mục 1. Slid
 
 ## Điểm thưởng
 
-Dùng **số thật** từ buổi trước (có ghi file hoặc link ở cột 4) được cộng tối đa 10 điểm; tổng không quá 100. "Chưa" không bị trừ điểm.
+Dùng **số thật** từ buổi trước (có ghi file hoặc link ở cột 4) được cộng +5 hoặc +10 theo [RUBRIC](../RUBRIC.md#điểm-thưởng); tổng không quá 100. Link phải mở được ở cửa sổ ẩn danh. "Chưa" không bị trừ điểm.
+
+Đầu vào **Dữ liệu** (slide trang 30) không có dòng riêng ở bảng A: chấm ở cột Sẵn sàng dữ liệu (Nhiệm vụ 2); chưa có thì ghi việc dữ liệu vào tầng Bây giờ.
 
 ## Tự kiểm
 

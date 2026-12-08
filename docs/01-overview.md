@@ -10,6 +10,8 @@ Câu hỏi trung tâm của buổi học (slide trang 8):
 
 > "12 tháng tới sản phẩm AI này làm gì trước, làm gì sau? Dựa vào đâu? Khi nào được cho AI tự làm nhiều hơn? Khi nào thì dừng?"
 
+Slide CS13 soạn cho lịch Khóa 4. Chỗ slide ghi "Ngày 22", "Ngày 23" hay "đã học ở Ngày …" là số buổi của K4, không phải buổi Day 23 của K5; bài lab này không dùng các số buổi đó.
+
 Dùng lại sản phẩm AI nhóm đã làm ở các buổi trước. Chưa có sản phẩm thì lấy một sản phẩm AI nhóm muốn làm, viết một câu mô tả ở README mục 1.
 
 | Nhiệm vụ | Khi nào | Bạn làm ra | File |
@@ -18,7 +20,7 @@ Dùng lại sản phẩm AI nhóm đã làm ở các buổi trước. Chưa có 
 | 1 · Giả thuyết | Trên lớp, 12 phút | 5–10 việc viết thành giả thuyết có chỉ số, ngưỡng, ngày | `1-danh-sach-viec.md` bảng 1 |
 | 2 · Ưu tiên | Trên lớp, 15 phút | Điểm RICE × 3 hệ số AI, thứ hạng, Tự làm / Mua / Chờ / Không làm | `1-danh-sach-viec.md` bảng 2 |
 | 3 · Mức tự động | Trên lớp, 13 phút | 4 mức, cổng bằng con số, chi phí và biên theo mức | `2-muc-tu-dong.md` |
-| 4 · Lộ trình sống | Trên lớp, 12 phút | Bảng 3 tầng, điều kiện dừng, lịch rà soát, khám nghiệm trước | `3-lo-trinh-ba-tang.md`, `4-ra-soat.md` |
+| 4 · Lộ trình sống | Trên lớp, 12 phút | Bảng 3 tầng, điều kiện dừng, lịch rà soát 30/60/90. Rà soát theo sự kiện và khám nghiệm trước: hoàn thiện ở nhà | `3-lo-trinh-ba-tang.md`, `4-ra-soat.md` |
 | 5 · Slide lãnh đạo | Ở nhà | 5 ô kết luận trước, 1 slide, câu trả lời "Bao giờ xong?" | `5-slide-lanh-dao.md` |
 
 Các nhiệm vụ nối vào nhau:
@@ -32,7 +34,7 @@ Các nhiệm vụ nối vào nhau:
 ## Sáu luật của bài
 
 1. **Mỗi việc là một giả thuyết**, không phải tên tính năng: kết quả, chỉ số, ngưỡng, ngày.
-2. **Chấm theo bằng chứng đang có, không theo hy vọng.** Không chắc thì chọn mức thấp hơn; chưa thử thì tự tin tối đa 0,8.
+2. **Chấm theo bằng chứng đang có, không theo hy vọng.** Không chắc thì chọn mức thấp hơn; chưa có số liệu đo hoặc lý do rất chắc thì tự tin tối đa 0,8.
 3. **Script tính, người quyết.** Điểm là điểm khởi đầu để thảo luận. Đổi thứ hạng là bình thường nhưng phải ghi lý do.
 4. **Cổng có đủ 4 phần:** chỉ số, ngưỡng, cỡ mẫu, người xác nhận. 0 lỗi trên n ca chỉ chứng minh lỗi dưới khoảng 3/n.
 5. **Chỉ tầng Bây giờ có ngày giao.** Điều kiện dừng viết theo mẫu NẾU – VÀO – THÌ, đo được ở quy mô thử.
@@ -51,7 +53,7 @@ Các nhiệm vụ nối vào nhau:
 | Điều kiện cần trước mỗi mức; Luật Trí tuệ nhân tạo | trang 54–55 | Nhiệm vụ 3 |
 | Mức tự động quyết định chi phí mỗi việc | trang 57 | Nhiệm vụ 3 |
 | Ba tầng; 8 dòng của tầng Bây giờ; bảng mẫu | trang 63–65 | Nhiệm vụ 4 |
-| Điều kiện dừng; khám nghiệm trước; rà soát | trang 66–69 | Nhiệm vụ 4 |
+| Điều kiện dừng; khám nghiệm trước; rà soát | trang 66–69 | Nhiệm vụ 4 (khám nghiệm trước là phần repo thêm, lấy từ lý thuyết trang 67) |
 | Một slide cho lãnh đạo; "Bao giờ xong?" | trang 70–72 | Nhiệm vụ 5 |
 
 ## Thuật ngữ cần nhớ
@@ -68,5 +70,7 @@ Các nhiệm vụ nối vào nhau:
 | Quy tắc ba | 0 lỗi trên n ca: tỷ lệ lỗi thật vẫn có thể đến khoảng 3/n |
 | Điều kiện dừng | Một trạng thái đo được và một ngày; không đạt thì dừng, đổi hướng hoặc lùi mức |
 | Khám nghiệm trước | Giả định dự án đã thất bại, tìm lý do trước khi bắt đầu |
+
+Số thứ tự file trong `ngay-23/` khác số nhiệm vụ (Nhiệm vụ 3 ở file `2-…`, Nhiệm vụ 4 ở file `3-…` và `4-…`). Xem bảng file ở README.
 
 Thang điểm ở [RUBRIC.md](../RUBRIC.md).

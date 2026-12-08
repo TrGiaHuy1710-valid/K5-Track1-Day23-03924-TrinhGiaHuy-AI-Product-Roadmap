@@ -15,6 +15,11 @@ for p in ["README.md", "ngay-23/0-dau-vao.md", "ngay-23/1-danh-sach-viec.md", "n
           "ngay-23/AI_SUPPORT_LOG.md", "scripts/tinh_diem.py", "scripts/kiem_nop_bai.py"]:
     if not (goc / p).exists():
         print(f"✗ Thiếu {p}"); ok = False
+if ok:
+    chay = subprocess.run([sys.executable, str(goc / "scripts" / "tinh_diem.py")], cwd=goc, capture_output=True,
+                          text=True, encoding="utf-8", errors="replace", timeout=30)
+    if "Traceback" in chay.stderr:
+        print("✗ scripts/tinh_diem.py chạy lỗi:\n" + chay.stderr.strip().splitlines()[-1]); ok = False
 try:
     origin = subprocess.run(["git", "remote", "get-url", "origin"], cwd=goc, capture_output=True,
                             text=True, timeout=10).stdout

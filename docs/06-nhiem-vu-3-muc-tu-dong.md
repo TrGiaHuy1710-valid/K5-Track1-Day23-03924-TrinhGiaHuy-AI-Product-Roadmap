@@ -2,7 +2,7 @@
 
 File: [`ngay-23/2-muc-tu-dong.md`](../ngay-23/2-muc-tu-dong.md). Slide trang 45–57, 82.
 
-Chọn **một việc chính** (thường là việc hạng 1 hoặc 2 có lựa chọn `Tự làm`) và thiết kế 4 mức tự động cho việc đó.
+Chọn **một việc chính** mà AI trực tiếp làm (thường là việc hạng 1 hoặc 2 có lựa chọn `Tự làm`) và thiết kế 4 mức tự động cho việc đó. Slide trang 82 mô tả 4 mức cho cả sản phẩm; repo thu hẹp về một việc cho vừa 13 phút. Việc hạng 1 là việc chìm (bộ đề, dữ liệu, tuân thủ) thì lấy việc AI làm có hạng cao nhất.
 
 ## Làm gì
 
@@ -16,7 +16,13 @@ Chọn **một việc chính** (thường là việc hạng 1 hoặc 2 có lựa
 python3 scripts/tinh_diem.py --ghi
 ```
 
+Windows: `py scripts/tinh_diem.py --ghi`. Làm trên web: tự tính theo công thức ở cuối trang, làm tròn đến đồng, biên làm tròn đến %.
+
 6. Viết kết luận từ bảng C: biên đạt mức nhóm cần từ mức nào.
+
+**Hết giờ thì ưu tiên:** cổng Mức 1–2 và mục B; điều kiện cần của Mức 3 viết ngắn.
+
+**Nếu đã có** (slide trang 82): sơ đồ người duyệt từ buổi trước thì mức tự động phải khớp sơ đồ đó. **Chưa có bộ đề** thì xây bộ đề là việc đầu tiên của tầng Bây giờ.
 
 ## Bốn mức của khóa học
 
@@ -31,7 +37,7 @@ Mức được định nghĩa theo **vai trò của con người**, không theo 
 
 ## Cổng đánh giá đủ 4 phần
 
-> Ví dụ: lên Mức 1 khi tỷ lệ nhân viên phải sửa < 15% trên ≥ 500 hội thoại và sai giá = 0. Người xác nhận: trưởng nhóm sản phẩm, ghi ngày và bộ đề đã dùng.
+> Ví dụ: lên Mức 1 khi tỷ lệ nhân viên phải sửa < 15% trên ≥ 500 hội thoại và sai giá = 0. Người xác nhận: trưởng nhóm sản phẩm, ghi ngày và bộ đề đã dùng. (Ngưỡng lấy từ slide trang 51; người xác nhận là ví dụ của repo.)
 
 | Phần | Viết gì |
 |---|---|
@@ -71,10 +77,10 @@ Người duyệt bấm đồng ý 99% có thể vì AI tốt, cũng có thể v�
 
 **Biên** = 1 − chi phí ÷ doanh thu mỗi việc
 
-Lấy số từ file CS9 của nhóm. Không có thì ước lượng và ghi rõ ở dòng "Nguồn các số trên". Người duyệt là nhân viên của khách (không phải người của mình) thì chi phí của mình không tăng, nhưng ghi rõ giả định đó.
+Lấy số từ file CS9 của nhóm. Không có thì ước lượng và ghi rõ ở dòng "Nguồn các số trên". Dùng số của bản mẫu thì ghi nguồn "bản mẫu, slide trang 57". Sản phẩm không có doanh thu (công cụ nội bộ, phi lợi nhuận): giá trị mỗi việc = phút tiết kiệm ÷ 60 × chi phí giờ, ghi là ước lượng. Số tiền ghi đầy đủ (`80.000`) hoặc có đơn vị (`80k`, `80 nghìn`); đừng viết `80` khi ý là 80 nghìn. Người duyệt là nhân viên của khách (không phải người của mình) thì chi phí của mình không tăng, nhưng ghi rõ giả định đó.
 
 ## Tự kiểm
 
-- [ ] Ít nhất 2 mức có cổng đánh giá bằng con số, có cỡ mẫu
+- [ ] Ít nhất 2 mức có cổng đủ 4 phần: chỉ số, ngưỡng bằng số, cỡ mẫu, người xác nhận
 - [ ] Mỗi mức ghi rõ người làm gì
 - [ ] Ít nhất 1 mức có biên ≥ 60% (hoặc giải thích vì sao sản phẩm chấp nhận biên thấp hơn)

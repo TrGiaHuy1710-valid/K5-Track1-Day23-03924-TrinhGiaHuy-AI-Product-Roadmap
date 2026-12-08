@@ -24,7 +24,7 @@ Theo cây cơ hội – giải pháp (slide trang 24): **Kết quả mong muốn
 
 ## Đừng quên việc "chìm"
 
-Xây bộ đề, làm sạch và xin quyền dùng dữ liệu, phân loại rủi ro, nhật ký và bảng giám sát cũng là việc, cũng viết thành giả thuyết. Ví dụ: "Ta tin rằng bộ đề 200 ca hỏi giá có đáp án sẽ cho phép đo tỷ lệ đúng trước khi bật cho khách. Đúng khi 2 người chấm khớp ≥ 90% trên 200 ca, trước ngày 30."
+Xây bộ đề, làm sạch và xin quyền dùng dữ liệu, phân loại rủi ro, nhật ký và bảng giám sát cũng là việc, cũng viết thành giả thuyết. Ví dụ: "Ta tin rằng bộ đề 200 ca hỏi giá có đáp án sẽ cho phép đo tỷ lệ đúng trước khi bật cho khách. Đúng khi 2 người chấm khớp ≥ 90% trên 200 ca, trước ngày 30 (ví dụ của repo)."
 
 ## Góc thực tế
 

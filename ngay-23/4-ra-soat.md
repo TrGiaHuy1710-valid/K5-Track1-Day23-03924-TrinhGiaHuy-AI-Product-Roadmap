@@ -4,6 +4,8 @@
 
 ## A · Lịch rà soát
 
+Trên lớp điền 3 dòng Ngày 30, 60, 90. Bốn dòng theo sự kiện và mục B hoàn thiện ở nhà, trước hạn nộp.
+
 | Khi nào | Nhìn chỉ số nào, ngưỡng bao nhiêu | Quyết định có thể | Ai quyết |
 |---|---|---|---|
 | Ngày 30 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
@@ -14,9 +16,9 @@
 | Đối thủ hoặc nền tảng lớn ra tính năng tương tự | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | Quy định mới hoặc hạn tuân thủ | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
-## B · Khám nghiệm trước
+## B · Khám nghiệm trước (ở nhà)
 
-Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự viết lý do, rồi nhóm chọn 3 lý do đáng lo nhất. Cột "Xử lý" chọn một: `Điều kiện dừng`, `Việc tầng Bây giờ`, `Rủi ro theo dõi`.
+Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự viết lý do, rồi chọn 3 lý do đáng lo nhất. Cột "Xử lý" chọn một: `Điều kiện dừng`, `Việc tầng Bây giờ`, `Rủi ro theo dõi`.
 
 | # | Lý do dự án có thể đã thất bại | Xử lý | Đã đưa vào đâu trong lộ trình |
 |---|---|---|---|

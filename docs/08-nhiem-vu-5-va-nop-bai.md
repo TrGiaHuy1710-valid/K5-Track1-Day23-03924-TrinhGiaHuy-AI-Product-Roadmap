@@ -7,7 +7,9 @@ File: [`ngay-23/5-slide-lanh-dao.md`](../ngay-23/5-slide-lanh-dao.md). Slide tra
 1. Điền 5 ô, **mỗi ô tối đa 60 chữ**, đúng thứ tự.
 2. Chuyển thành **1 slide** (thêm 1 slide bảng lộ trình nếu kịp). Đưa file PDF/PNG vào thư mục `ngay-23/`, hoặc dán link Google Slides/Canva mở được cho mọi người có link.
 3. Tập trả lời hai câu: **"Bao giờ xong?"** và **"Nếu sai thì sao?"**, ghi vào bảng C.
-4. Chạy `python3 scripts/kiem_nop_bai.py` đến khi in `Sẵn sàng nộp`.
+4. Chạy `python3 scripts/kiem_nop_bai.py` (Windows: `py scripts/kiem_nop_bai.py`) đến khi in `Sẵn sàng nộp`. Làm trên web: tự soát 8 câu ở cuối [RUBRIC.md](../RUBRIC.md).
+
+**Nếu đã có** (slide trang 85) slide CS9: dùng kết luận của slide đó làm câu mở đầu ô 1, rồi cập nhật bằng số của bảng ba tầng.
 
 | Ô | Viết gì |
 |---|---|
@@ -21,11 +23,11 @@ File: [`ngay-23/5-slide-lanh-dao.md`](../ngay-23/5-slide-lanh-dao.md). Slide tra
 
 Khi bị hỏi "Bao giờ xong?": hứa **ngày giao** cho tầng Bây giờ, **ngày ra quyết định** cho tầng Tiếp theo; tầng Sau này chỉ nêu **điều kiện**. Ví dụ tốt ở [bản mẫu](02-example.md#nhiệm-vụ-5--trả-lời-bao-giờ-xong-slide-trang-72).
 
-Slide làm chung trong nhóm cũng được, nhưng 5 ô ở file `.md` và bảng C mỗi người tự viết lại bằng lời của mình.
+Slide làm chung trong nhóm cũng được, nhưng 5 ô ở file `.md` và bảng C mỗi người tự viết lại bằng lời của mình. Trùng nguyên văn với bạn cùng nhóm thì chỉ được một phần điểm (RUBRIC 5a, 5d).
 
 ## AI log
 
-Ghi vào `ngay-23/AI_SUPPORT_LOG.md` việc AI làm, việc bạn làm, và bạn kiểm lại thế nào. Ví dụ:
+Ghi vào `ngay-23/AI_SUPPORT_LOG.md` việc AI làm, việc bạn làm, và bạn kiểm lại thế nào. Chép AI log của nhóm từ repo làm chung rồi thêm dòng của mình. Thiếu AI log thì không được điểm thưởng. Ví dụ (của repo):
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
