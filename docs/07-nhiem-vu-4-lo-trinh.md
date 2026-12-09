@@ -86,5 +86,5 @@ Phần repo thêm, lấy từ lý thuyết slide trang 67; làm ở nhà. Giả 
 - [ ] Tầng Tiếp theo có ngày ra quyết định; tầng Sau này không có ngày
 - [ ] Có dòng ngày giao (tầng Bây giờ) và ngày ra quyết định (tầng Tiếp theo)
 - [ ] Trên lớp: rà soát 30/60/90 có chỉ số, quyết định, người quyết
-- [ ] Commit repo làm chung trước khi hết giờ
+- [ ] Commit repo của bạn trước khi hết giờ
 - [ ] Ở nhà: đủ 7 dòng rà soát và 3 lý do khám nghiệm trước

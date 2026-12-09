@@ -1,8 +1,8 @@
 # Lab Ngày 23 · Lộ trình sản phẩm AI
 
-60 phút thực hành theo nhóm · Nhiệm vụ 5 làm ở nhà · Mỗi người nộp link repo GitHub cá nhân trên LMS
+60 phút thực hành · Bàn luận theo nhóm, mỗi người tự làm bài trên repo riêng · Nhiệm vụ 5 làm ở nhà · Mỗi người nộp link repo của mình trên LMS
 
-Không cần API key, không cần biết code. Được dùng AI để phản biện bảng của nhóm, miễn là khai trong AI log và nhóm tự quyết sửa hay giữ.
+Không cần API key, không cần biết code. Được dùng AI để phản biện bảng của bạn, miễn là khai trong AI log và bạn tự quyết sửa hay giữ.
 
 ## Đề bài
 

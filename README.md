@@ -1,7 +1,7 @@
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.9%2B-2e548a?style=flat-square">
   <img alt="Buổi" src="https://img.shields.io/badge/th%E1%BB%B1c%20h%C3%A0nh-60%20ph%C3%BAt-1a3355?style=flat-square">
-  <img alt="Hình thức" src="https://img.shields.io/badge/theo%20nh%C3%B3m%20%C2%B7%20n%E1%BB%99p%20c%C3%A1%20nh%C3%A2n-kh%C3%B4ng%20c%E1%BA%A7n%20API%20key-2f8f5b?style=flat-square">
+  <img alt="Hình thức" src="https://img.shields.io/badge/b%C3%A0n%20nh%C3%B3m%20%C2%B7%20n%E1%BB%99p%20c%C3%A1%20nh%C3%A2n-kh%C3%B4ng%20c%E1%BA%A7n%20API%20key-2f8f5b?style=flat-square">
   <img alt="Track" src="https://img.shields.io/badge/AI20K-Track%201%20%C2%B7%20Day%2023-667085?style=flat-square">
 </p>
 
@@ -11,9 +11,12 @@
 
 > **Lộ trình không tạo ra số liệu mới.** Nó sắp xếp các con số đã có thành thứ tự công việc và các điểm ra quyết định. Số nào lấy từ buổi trước thì ghi nguồn; số nào là ước lượng thì ghi rõ là ước lượng. Repo là Public: không đưa dữ liệu khách hàng thật hay thông tin cá nhân của người khác.
 
-Nhóm bạn lấy sản phẩm AI đã làm ở các buổi trước, viết lại các việc định làm thành **giả thuyết đo được**, chấm điểm ưu tiên có **3 hệ số riêng của AI**, thiết kế **4 mức tự động** với cổng đánh giá bằng con số, rồi xếp tất cả vào bảng **Bây giờ / Tiếp theo / Sau này** có điều kiện dừng và lịch rà soát. Ở nhà, bạn viết **1 slide cho lãnh đạo** theo kiểu kết luận trước.
+Bạn lấy sản phẩm AI nhóm đã làm ở các buổi trước, viết lại các việc định làm thành **giả thuyết đo được**, chấm điểm ưu tiên có **3 hệ số riêng của AI**, thiết kế **4 mức tự động** với cổng đánh giá bằng con số, rồi xếp tất cả vào bảng **Bây giờ / Tiếp theo / Sau này** có điều kiện dừng và lịch rà soát. Ở nhà, bạn viết **1 slide cho lãnh đạo** theo kiểu kết luận trước.
 
-**Hình thức:** Nhiệm vụ 0–4 làm **theo nhóm** trên lớp (60 phút). Nhiệm vụ 5 làm ở nhà. **Mỗi người nộp một repo cá nhân** trên LMS, trong đó có bài chung của nhóm.
+**Hình thức: bàn luận theo nhóm, mỗi người tự làm và nộp bài riêng.**
+- **Nhóm:** chọn chung một sản phẩm, cùng bàn từng nhiệm vụ (danh sách việc, cách chấm hệ số, cổng, điều kiện dừng) và phản biện bài của nhau.
+- **Cá nhân:** mỗi người có **repo riêng**, tự điền mọi file trong `ngay-23/`, tự chạy script, tự viết giả thuyết, lý do và kết luận bằng lời của mình, rồi tự nộp link trên LMS. Không có bài chung để chép: không có repo riêng thì không có điểm.
+- Nhiệm vụ 0–4 làm trên lớp (60 phút); Nhiệm vụ 5 và phần còn dở làm ở nhà. TA chấm từng người, ở commit cuối trước hạn LMS.
 
 **Dành cho ai:** không cần API key hay biết code. Bạn cần slide ngày 23 và, nếu có, file kinh tế sản phẩm (CS9), báo cáo đánh giá, tài liệu yêu cầu sản phẩm của nhóm. Python 3.9+ (không cài thêm thư viện) dùng để **tự tính điểm ưu tiên, chi phí mỗi việc** và tự kiểm. [Xem các chặng và điểm tự kiểm](CHECKPOINTS.md).
 
@@ -65,21 +68,21 @@ flowchart LR
 | 0:17–0:32 | [Nhiệm vụ 2 · Chấm điểm ưu tiên](docs/05-nhiem-vu-2-uu-tien.md) | Bảng 2 trong [`ngay-23/1-danh-sach-viec.md`](ngay-23/1-danh-sach-viec.md) |
 | 0:32–0:45 | [Nhiệm vụ 3 · Các mức tự động và cổng đánh giá](docs/06-nhiem-vu-3-muc-tu-dong.md) | [`ngay-23/2-muc-tu-dong.md`](ngay-23/2-muc-tu-dong.md) |
 | 0:45–0:57 | [Nhiệm vụ 4 · Bảng ba tầng, điều kiện dừng, rà soát 30/60/90](docs/07-nhiem-vu-4-lo-trinh.md) | [`ngay-23/3-lo-trinh-ba-tang.md`](ngay-23/3-lo-trinh-ba-tang.md), [`ngay-23/4-ra-soat.md`](ngay-23/4-ra-soat.md) |
-| 0:57–1:00 | Chủ repo làm chung commit bài của nhóm | Link repo làm chung ghi vào README mục 1 của mọi thành viên |
-| Ở nhà | Chép bài nhóm sang repo mình ([cách chép](SUBMISSION.md)); hoàn thiện rà soát theo sự kiện, khám nghiệm trước; [Nhiệm vụ 5 · Slide cho lãnh đạo, AI log, nộp](docs/08-nhiem-vu-5-va-nop-bai.md) | [`ngay-23/5-slide-lanh-dao.md`](ngay-23/5-slide-lanh-dao.md), [`AI_SUPPORT_LOG.md`](ngay-23/AI_SUPPORT_LOG.md) |
+| 0:57–1:00 | Mỗi người commit bài trên repo của mình | |
+| Ở nhà | Hoàn thiện rà soát theo sự kiện, khám nghiệm trước; [Nhiệm vụ 5 · Slide cho lãnh đạo, AI log, nộp](docs/08-nhiem-vu-5-va-nop-bai.md) | [`ngay-23/5-slide-lanh-dao.md`](ngay-23/5-slide-lanh-dao.md), [`AI_SUPPORT_LOG.md`](ngay-23/AI_SUPPORT_LOG.md) |
 
 Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang 78) là 3:00–4:00. Số thứ tự file trong `ngay-23/` khác số nhiệm vụ: nhìn cột cuối của bảng này.
 
-## Vai trò trong nhóm
+## Vai trò khi bàn trong nhóm
 
-Đổi vai sau mỗi nhiệm vụ (slide trang 77).
+Đổi vai sau mỗi nhiệm vụ (slide trang 77). Vai chỉ dùng lúc bàn; ai cũng tự điền bài của mình.
 
 | Vai | Làm gì |
 |---|---|
-| Điều phối | Giữ giờ, chia việc, nhắc commit |
-| Tính số | Điền và kiểm tra con số, chạy `scripts/tinh_diem.py` |
+| Điều phối | Giữ giờ, dẫn bàn từng nhiệm vụ, nhắc mọi người commit |
+| Tính số | So điểm và chi phí script ra ở máy từng người; chỗ lệch nhiều là chỗ cần bàn |
 | Phản biện | Hỏi AI tìm chỗ yếu của bảng; nhóm tự quyết sửa hay giữ |
-| Ghi chép | Ghi lý do đổi thứ hạng, ghi điều kiện dừng |
+| Ghi chép | Tóm ý nhóm đã thống nhất và chỗ còn khác nhau, để mỗi người tự viết lý do |
 
 ## Thứ tự cần giữ
 
@@ -106,8 +109,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
 - Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
+- Thành viên nhóm: <!-- Điền: những người cùng bàn, chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
 - Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
 
 | Nhiệm vụ | File |

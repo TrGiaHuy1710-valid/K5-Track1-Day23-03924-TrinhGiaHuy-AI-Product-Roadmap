@@ -73,11 +73,12 @@ Trên lớp chỉ cần dòng 30/60/90 của 4c; bốn dòng theo sự kiện v�
 - File có con số đó nhưng khác do làm tròn: vẫn cộng.
 - File mở được mà không có con số đó: áp mục trừ nặng bên dưới.
 
-## Làm nhóm, nộp cá nhân
+## Bàn nhóm, nộp cá nhân
 
-- Nhiệm vụ 0–4 là bài chung của nhóm. Các thành viên có nội dung giống nhau được điểm giống nhau ở phần 1–4. README mục 1 ghi `Nhóm:` theo số nhóm coach phát, và link repo làm chung.
-- Nhiệm vụ 5 mỗi người tự viết 5 ô và bảng C; slide có thể làm chung. Ô 1–5 hoặc bảng C trùng nguyên văn với thành viên khác: 5a và 5d là Một phần.
-- Hai nhóm khác nhau có Nhiệm vụ 0–4 trùng nguyên văn: TA báo giảng viên, chưa chấm phần đó.
+- Mỗi người được chấm riêng trên repo của mình, ở cả năm phần. README mục 1 ghi `Nhóm:` theo số nhóm coach phát và tên những người cùng bàn.
+- Được giống bạn cùng nhóm: sản phẩm, số liệu đầu vào có nguồn (CS9, báo cáo đánh giá), danh sách việc đã bàn chung.
+- Phải tự viết: giả thuyết, điểm hệ số, Chọn và Lý do, cổng, điều kiện dừng, kết luận, 5 ô và bảng C của slide. Ô viết trùng nguyên văn với người khác: mã chứa ô đó là Một phần. Cả file trùng nguyên văn: cả phần chứa file đó là Không, và TA báo giảng viên.
+- Slide (file hoặc link) có thể làm chung, nhưng 5 ô ở `5-slide-lanh-dao.md` vẫn tự viết.
 - Vắng buổi học: làm một mình đủ Nhiệm vụ 0–5, ghi ở README mục 1 "Nhóm: làm một mình", "Thành viên nhóm" ghi tên mình.
 - TA chấm commit cuối cùng trước hạn nộp trên LMS.
 

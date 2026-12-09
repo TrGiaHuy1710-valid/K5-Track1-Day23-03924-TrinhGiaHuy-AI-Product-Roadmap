@@ -40,16 +40,12 @@ def kiem_readme():
     print("README.md · mục 1 Thông tin người nộp")
     text = doc(GOC / "README.md")
     so_loi = 0
-    for nhan in ["Họ và tên", "Mã học viên", "Lớp", "Nhóm", "Thành viên nhóm", "Repo làm chung của nhóm",
-                 "Sản phẩm AI của nhóm"]:
+    for nhan in ["Họ và tên", "Mã học viên", "Lớp", "Nhóm", "Thành viên nhóm", "Sản phẩm AI của nhóm"]:
         g = gia_tri_nhan(text, nhan)
         if g is None:
             loi(f"không thấy dòng '- {nhan}:'. Đừng đổi chữ trước dấu hai chấm"); so_loi += 1
         elif la_trong(g):
             loi(f"chưa điền '{nhan}'"); so_loi += 1
-    g = gia_tri_nhan(text, "Repo làm chung của nhóm") or ""
-    if not la_trong(g) and not URL.search(g) and "một mình" not in g.lower():
-        chu_y("'Repo làm chung của nhóm' nên là link https://github.com/…, hoặc ghi 'làm một mình'")
     if so_loi == 0:
         dat("đã điền đủ mục 1")
     return so_loi

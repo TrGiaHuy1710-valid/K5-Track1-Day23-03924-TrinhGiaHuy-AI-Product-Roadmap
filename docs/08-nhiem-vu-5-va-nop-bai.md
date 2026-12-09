@@ -23,11 +23,11 @@ File: [`ngay-23/5-slide-lanh-dao.md`](../ngay-23/5-slide-lanh-dao.md). Slide tra
 
 Khi bị hỏi "Bao giờ xong?": hứa **ngày giao** cho tầng Bây giờ, **ngày ra quyết định** cho tầng Tiếp theo; tầng Sau này chỉ nêu **điều kiện**. Ví dụ tốt ở [bản mẫu](02-example.md#nhiệm-vụ-5--trả-lời-bao-giờ-xong-slide-trang-72).
 
-Slide làm chung trong nhóm cũng được, nhưng 5 ô ở file `.md` và bảng C mỗi người tự viết lại bằng lời của mình. Trùng nguyên văn với bạn cùng nhóm thì chỉ được một phần điểm (RUBRIC 5a, 5d).
+Slide làm chung trong nhóm cũng được, nhưng 5 ô ở file `.md` và bảng C mỗi người tự viết bằng lời của mình. Trùng nguyên văn với bạn cùng nhóm thì chỉ được một phần điểm (RUBRIC, mục Bàn nhóm, nộp cá nhân).
 
 ## AI log
 
-Ghi vào `ngay-23/AI_SUPPORT_LOG.md` việc AI làm, việc bạn làm, và bạn kiểm lại thế nào. Chép AI log của nhóm từ repo làm chung rồi thêm dòng của mình. Thiếu AI log thì không được điểm thưởng. Ví dụ (của repo):
+Ghi vào `ngay-23/AI_SUPPORT_LOG.md` việc AI làm, việc bạn làm, và bạn kiểm lại thế nào. Thiếu AI log thì không được điểm thưởng. Ví dụ (của repo):
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
