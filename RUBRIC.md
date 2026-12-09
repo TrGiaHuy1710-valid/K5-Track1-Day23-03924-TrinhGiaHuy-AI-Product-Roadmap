@@ -75,11 +75,11 @@ Trên lớp chỉ cần dòng 30/60/90 của 4c; bốn dòng theo sự kiện v�
 
 ## Bàn nhóm, nộp cá nhân
 
-- Mỗi người được chấm riêng trên repo của mình, ở cả năm phần. README mục 1 ghi `Nhóm:` theo số nhóm coach phát và tên những người cùng bàn.
+- Mỗi người được chấm riêng trên repo của mình, ở cả năm phần.
 - Được giống bạn cùng nhóm: sản phẩm, số liệu đầu vào có nguồn (CS9, báo cáo đánh giá), danh sách việc đã bàn chung.
 - Phải tự viết: giả thuyết, điểm hệ số, Chọn và Lý do, cổng, điều kiện dừng, kết luận, 5 ô và bảng C của slide. Ô viết trùng nguyên văn với người khác: mã chứa ô đó là Một phần. Cả file trùng nguyên văn: cả phần chứa file đó là Không, và TA báo giảng viên.
 - Slide (file hoặc link) có thể làm chung, nhưng 5 ô ở `5-slide-lanh-dao.md` vẫn tự viết.
-- Vắng buổi học: làm một mình đủ Nhiệm vụ 0–5, ghi ở README mục 1 "Nhóm: làm một mình", "Thành viên nhóm" ghi tên mình.
+- Vắng buổi học: tự làm đủ Nhiệm vụ 0–5 như mọi người, không cần bàn nhóm.
 - TA chấm commit cuối cùng trước hạn nộp trên LMS.
 
 ## Trừ điểm nặng

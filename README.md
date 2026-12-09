@@ -97,7 +97,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 | Thư mục, file | Dùng để |
 |---|---|
-| [`README.md`](README.md) | **Mục 1** của bài nộp: thông tin người nộp, nhóm, sản phẩm, và mục lục |
+| [`README.md`](README.md) | **Mục 1** của bài nộp: thông tin người nộp, sản phẩm, và mục lục |
 | [`ngay-23/`](ngay-23/) | Bài làm: **Nhiệm vụ 0–5** theo đúng thứ tự, cộng AI log |
 | [`docs/`](docs/) | Hướng dẫn từng nhiệm vụ và bản mẫu |
 | [`scripts/`](scripts/) | `tinh_diem.py` tự tính điểm ưu tiên và chi phí mỗi việc; `kiem_nop_bai.py` tự kiểm trước khi nộp |
@@ -108,9 +108,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: những người cùng bàn, chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
 
 | Nhiệm vụ | File |
 |---|---|

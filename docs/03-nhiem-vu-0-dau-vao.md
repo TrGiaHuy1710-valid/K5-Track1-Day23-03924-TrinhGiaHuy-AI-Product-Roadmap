@@ -4,7 +4,7 @@ File: [`ngay-23/0-dau-vao.md`](../ngay-23/0-dau-vao.md) và README mục 1. Slid
 
 ## Làm gì
 
-1. Điền README mục 1: họ tên, mã học viên, lớp, nhóm, thành viên, **một câu** mô tả sản phẩm AI của nhóm.
+1. Điền README mục 1: họ tên, mã học viên, lớp, **một câu** mô tả sản phẩm AI.
 2. Với 6 đầu vào ở bảng A, ghi `Có` hoặc `Chưa`.
 3. Có: ghi tên file, link hoặc con số dùng lại, và sẽ dùng ở nhiệm vụ nào. Chưa có: ghi việc cần làm, việc đó sẽ thành một dòng trong danh sách việc ở Nhiệm vụ 1.
 4. Bảng B: viết 1 chỉ số Sao Bắc Đẩu và 3 chỉ số đầu vào.

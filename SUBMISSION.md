@@ -32,7 +32,7 @@ Cấu trúc sau khi làm xong:
 
 ```
 K5-Track1-Day23-2501234-NguyenVanAn-AI-Product-Roadmap/
-├── README.md                    ← mục 1: họ tên, mã HV, lớp, nhóm, thành viên, sản phẩm
+├── README.md                    ← mục 1: họ tên, mã HV, lớp, sản phẩm
 └── ngay-23/
     ├── 0-dau-vao.md             ← NV0: đầu vào, chỉ số
     ├── 1-danh-sach-viec.md      ← NV1 bảng 1, NV2 bảng 2
@@ -44,4 +44,4 @@ K5-Track1-Day23-2501234-NguyenVanAn-AI-Product-Roadmap/
     └── AI_SUPPORT_LOG.md
 ```
 
-Mở link repo (và link slide, nếu có) bằng cửa sổ ẩn danh trước khi nộp để chắc chắn giảng viên đọc được. Repo Public: không đưa dữ liệu khách hàng thật, số điện thoại hay thông tin cá nhân của người khác. Mã học viên chỉ ghi của bạn; thành viên nhóm chỉ ghi họ tên.
+Mở link repo (và link slide, nếu có) bằng cửa sổ ẩn danh trước khi nộp để chắc chắn giảng viên đọc được. Repo Public: không đưa dữ liệu khách hàng thật, số điện thoại hay thông tin cá nhân của người khác. Mã học viên chỉ ghi của bạn.
