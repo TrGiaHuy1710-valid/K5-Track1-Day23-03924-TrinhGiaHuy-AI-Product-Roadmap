@@ -1,38 +1,30 @@
 # 3 · Các mức tự động và cổng đánh giá
 
-> Điền theo [Nhiệm vụ 3](../docs/06-nhiem-vu-3-muc-tu-dong.md). Mức được định nghĩa theo **người làm gì**, không theo độ "thông minh" của AI. Cổng đánh giá đủ 4 phần: **chỉ số, ngưỡng, cỡ mẫu, người xác nhận**.
-
 ## A · Bốn mức tự động của sản phẩm
 
-Cột "% việc có người duyệt" ghi số phần trăm, ví dụ `25%`. Mức 0 là điểm xuất phát nên không cần cổng.
-
 | Mức | AI làm gì | Người làm gì | Cổng để lên mức này | Điều kiện cần: dữ liệu, hạ tầng, tuân thủ, con người | % việc có người duyệt | Ai duyệt |
-|---|---|---|---|---|---|---|
-| Mức 0 · Gợi ý | <!-- Điền --> | <!-- Điền --> | Không cần: điểm xuất phát | <!-- Điền --> | 100% | <!-- Điền --> |
-| Mức 1 · Hỗ trợ có duyệt | <!-- Điền --> | <!-- Điền --> | <!-- Điền: chỉ số + ngưỡng + cỡ mẫu + người xác nhận. Ví dụ: 0 lỗi nghiêm trọng trên 1.000 ca (lỗi thật < 0,3%), trưởng nhóm sản phẩm xác nhận --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 2 · Tự động một phần | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 3 · Tự động có giám sát | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+|---|---|---|---|---|---:|---|
+| Mức 0 · Gợi ý | Đọc tin nhắn, điền 8 trường và soạn reply nháp; không gửi hay xác nhận vé. | Nhân viên đọc toàn bộ tin nhắn, sửa mọi trường và tự gửi khách. | Không cần: điểm xuất phát | Bộ đề chuẩn, log đầy đủ, nhân viên có giao diện sửa và quyền bỏ qua AI. | 100% | Nhân viên đặt vé |
+| Mức 1 · Hỗ trợ có duyệt | Trích xuất và đề xuất reply; đánh dấu ca ngoài phạm vi, thiếu trường hoặc giờ không hợp lệ. | Nhân viên duyệt mọi output trước khi gửi. | Trên ≥ 500 hội thoại đã duyệt: exact-match đủ 8 trường ≥ 85%, judge trung bình ≥ 1,5/2, critical = 0%, người quản lý vận hành xác nhận. | Bộ 26 ca + ≥ 500 ca thật đã ẩn danh; log phiên bản; checklist dữ liệu cá nhân; đủ nhân viên duyệt. | 25% | Trưởng ca và QA |
+| Mức 2 · Tự động một phần | Tự gửi các ca đạt điều kiện an toàn: đủ trường, tuyến/giờ trong bảng, không có cờ mơ hồ; đẩy ca khác vào hàng đợi. | Nhân viên duyệt 100% ca bị gắn cờ và mẫu ngẫu nhiên 10% ca tự gửi. | Trên ≥ 1.000 hội thoại: critical = 0%, case_pass ≥ 90%, escalation đúng ≥ 95%, median xử lý ≤ 5 phút; bác sĩ sản phẩm/QA và trưởng vận hành cùng xác nhận. | Dataset gắn nhãn, kiểm soát truy cập, monitoring và rollback; chính sách lưu/xóa dữ liệu; ca cờ đỏ có người trực. | 10% | QA + trưởng vận hành |
+| Mức 3 · Tự động có giám sát | Tự xử lý ca trong phạm vi đã khóa, tự chuyển ca rủi ro và báo cáo drift; không bao giờ tự đặt/giữ vé. | Người giám sát xem dashboard, mẫu 5% và mọi cảnh báo; có thể lùi ngay về Mức 1. | Trên ≥ 2.000 hội thoại trong shadow/production: critical = 0%, case_pass ≥ 95%, escalation đúng ≥ 98%, khiếu nại do reply ≤ 1%; hội đồng phát hành xác nhận. | Audit log bất biến, cảnh báo realtime, quyền thu hồi, đánh giá drift theo tuyến và ngôn ngữ; lịch trực và quy trình sự cố. | 5% | Hội đồng phát hành sản phẩm |
 
 ## B · Số đầu vào để tính chi phí mỗi việc
 
-Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn vị). Viết `80.000`, `80k` hoặc `80 nghìn`; đừng viết `80` khi ý là 80 nghìn. "Việc" là một đơn vị công việc AI xử lý, ví dụ một hội thoại, một hồ sơ.
-
-- Chi phí mô hình mỗi việc: <!-- Điền: số -->
-- Chi phí hạ tầng, công cụ khác mỗi việc: <!-- Điền: số -->
-- Số phút mỗi lần duyệt: <!-- Điền: số -->
-- Chi phí một giờ của người duyệt: <!-- Điền: số -->
-- Doanh thu hoặc giá trị mỗi việc: <!-- Điền: số. Không có doanh thu: phút tiết kiệm ÷ 60 × chi phí giờ, ghi là ước lượng ở dòng Nguồn -->
-- Nguồn các số trên: <!-- Điền: file CS9 của nhóm (dòng nào) hoặc "ước lượng của nhóm: …" -->
+- Chi phí mô hình mỗi việc: **1.200 đồng**
+- Chi phí hạ tầng, công cụ khác mỗi việc: **300 đồng**
+- Số phút mỗi lần duyệt: **4 phút**
+- Chi phí một giờ của người duyệt: **120.000 đồng**
+- Doanh thu hoặc giá trị mỗi việc: **20.000 đồng**
+- Nguồn các số trên: **ước lượng của nhóm để lập kế hoạch, chưa có CS9; mô hình 1.200 + hạ tầng 300 đồng/hội thoại, 4 phút duyệt và 120.000 đồng/giờ; giá trị 20.000 đồng/hội thoại là ước lượng thời gian tổng đài tiết kiệm, cần thay bằng CS9 khi có.**
 
 ## C · Chi phí mỗi việc và biên lợi nhuận theo mức
 
-Để trống: chạy `python3 scripts/tinh_diem.py --ghi`. Công thức: chi phí = mô hình + hạ tầng + % duyệt × (phút ÷ 60 × chi phí giờ); biên = 1 − chi phí ÷ doanh thu.
-
 | Mức | % duyệt | Chi phí mỗi việc | Biên lợi nhuận |
-|---|---|---|---|
-| Mức 0 | | | |
-| Mức 1 | | | |
-| Mức 2 | | | |
-| Mức 3 | | | |
+|---|---:|---:|---:|
+| Mức 0 | 100% | 9.500 | 53% |
+| Mức 1 | 25% | 3.500 | 83% |
+| Mức 2 | 10% | 2.300 | 89% |
+| Mức 3 | 5% | 1.900 | 91% |
 
-- Kết luận từ bảng C: <!-- Điền: biên đạt mức nhóm cần từ mức nào; vậy mức nào phải ngắn, mức nào là đích -->
+- Kết luận từ bảng C: **Với giá trị ước lượng 20.000 đồng, cả bốn mức có biên dương; Mức 0 chỉ là baseline có biên khoảng 52,5%, Mức 1 là đích ngắn hạn vì còn duyệt toàn bộ output, còn Mức 2–3 chỉ triển khai sau khi qua cổng an toàn.**

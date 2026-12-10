@@ -1,24 +1,22 @@
-# 5 · Slide lộ trình cho lãnh đạo (ở nhà)
-
-> Điền theo [Nhiệm vụ 5](../docs/08-nhiem-vu-5-va-nop-bai.md). Năm ô theo đúng thứ tự, **mỗi ô tối đa 60 chữ**. Ý trên cùng là tóm tắt của các ý bên dưới: người nghe chỉ kịp nghe câu đầu vẫn biết phải quyết định gì.
+# 5 · Slide lộ trình cho lãnh đạo
 
 ## A · Năm ô của slide
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Duyệt Mức 1 cho trợ lý Zalo đến ngày 2027-01-10: giữ critical = 0%, exact-match ≥ 85% trên 26 ca; quyết định Mức 2 vào ngày 2027-02-09 sau ≥ 1.000 ca. |
+| 2. Ba việc chính | Bây giờ: guardrail + regression + hàng đợi người duyệt. · Tiếp theo: shadow ≥ 1.000 ca để xét Mức 2. · Sau này: Mức 3 có giám sát khi đạt cổng 2.000 ca. |
+| 3. Cần gì | 1 QA, 1 trưởng vận hành, 4 phút duyệt/ca, dashboard và quyền rollback; chi phí nền 1.500 đồng/ca, các số kinh tế hiện là ước lượng vì chưa có CS9. |
+| 4. Rủi ro lớn nhất | AI bịa giờ/tuyến hoặc xác nhận khống. Kiểm chứng bằng critical = 0% trên mỗi lô; chỉ một lỗi là dừng nâng mức và lùi về Mức 0. |
+| 5. Khi nào xem lại | Rà ngày 30, 60, 90; rà ngay khi model bị ngừng, giá đổi, đối thủ ra tính năng tương tự hoặc có quy định mới. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: [Slide lãnh đạo](slide-lanh-dao.md)
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Tầng Bây giờ giao ngày 2027-01-10; ngày 2027-02-09 quyết định có lên Mức 2 sau shadow và ≥ 1.000 ca. Tầng Sau này chỉ mở khi đạt cổng 2.000 ca, không cam kết ngày giao. |
+| Nếu sai thì sao? | Nếu critical > 0%, case_pass dưới 90%, escalation dưới 95% hoặc khiếu nại vượt 1% thì dừng nâng mức, báo QA và lùi Mức 1/0; giới hạn chi phí theo biên tối thiểu 50%. |

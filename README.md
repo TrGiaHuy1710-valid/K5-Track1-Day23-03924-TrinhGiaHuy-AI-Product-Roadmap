@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: **Trịnh Gia Huy**
+- Mã học viên: **2A202603924**
+- Lớp: **K5-L3B**
+- Sản phẩm AI: **Trợ lý Zalo cho nhà xe: đọc tin nhắn đặt vé/hỏi lịch, trích xuất 8 trường dữ liệu và tạo phản hồi để nhân viên xác nhận; AI không tự đặt hoặc giữ vé.**
 
 | Nhiệm vụ | File |
 |---|---|
